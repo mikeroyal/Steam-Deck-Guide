@@ -187,6 +187,8 @@
   <img src="https://user-images.githubusercontent.com/45159366/199429576-278a8604-7f76-4a41-abeb-84d03865daeb.png">
 </p>
 
+[PatchCraft Launcher](https://github.com/cook0001/Patchcraft-Launcher) is an unofficial native Linux and SteamOS launcher (free, proprietary) for RuneScape 3, Old School RuneScape (RuneLite, HDOS, and Official), and RuneScape: Dragonwilds with Jagex Account sign-in. It includes gamepad navigation, 1280x800 Steam Deck scaling, a userspace SteamOS installer that does not disable `steamos-readonly`, and a [Flatpak](https://repo.patchcraft.dev/flatpak/patchcraft.flatpakref) with bundled OpenSSL 1.1 and Java 21 runtimes.
+
 ## Game Streaming
 
 [Back to the Top](#games-and-software)
