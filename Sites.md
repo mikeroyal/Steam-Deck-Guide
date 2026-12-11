@@ -39,6 +39,8 @@ These sites collect lots of entries into one convenient site. Some are for games
 - [Steam Deck Playable Games List](https://steamdb.info/instantsearch/?refinementList%5Boslist%5D%5B0%5D=Steam%20Deck%20Playable)
 - [Steam Deck Unsupported Games List](https://steamdb.info/instantsearch/?refinementList%5Boslist%5D%5B0%5D=Steam%20Deck%20Unsupported)
 
+[GTA Cheats 6](https://gtacheats6.com) is a fast, ad-light searchable database of Grand Theft Auto cheat codes, vehicle spawns, button combinations, and gameplay guides across PC, PlayStation, and Xbox.
+
 ### Game Settings
 
 [Back to Top](#sites)
