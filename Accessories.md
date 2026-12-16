@@ -476,6 +476,9 @@ Xbox Adaptive Controller. Image Credit: [Microsoft](https://www.xbox.com/)
  <img src="https://user-images.githubusercontent.com/45159366/218290132-7a548dea-8c9b-4c96-8efb-24b9d8c7f74c.png">
 </p>
 
+[Keymorph](https://keymorph.app) is a Windows app that enables native keyboard and mouse use on PS5, Xbox, and Nintendo Switch without console modifications. Supports per-game sensitivity, button mapping, and dead zones. Available for a one-time purchase of €14.99.
+
+
 ## Joysticks
 
  [GuliKit Electromagnetic Joystick Module 2.0 for Steam Deck](https://www.gulikit.com/productinfo/1026071.html)
