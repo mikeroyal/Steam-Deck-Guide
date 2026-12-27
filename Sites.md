@@ -54,3 +54,9 @@ These sites collect lots of entries into one convenient site. Some are for games
 [Steam Grid DB]()
 
 [Steam Deck Repo]()
+
+### Controller Testing
+
+[Back to Top](#sites)
+
+[ControllerTest](https://controllertest.com/tools/) is a free browser-based gamepad tester for checking buttons, sticks (including drift), triggers, vibration, and mapping on a connected controller, with no install required.
